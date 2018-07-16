@@ -1,1 +1,1 @@
-_Translating commands sine 2018_ (c) 2018-2018 [Keyboard Smashers](https://github.com/KeyboardSmashers/)
+_Translating commands since 2018_ (c) 2018-2018 [Keyboard Smashers](https://github.com/KeyboardSmashers/)
